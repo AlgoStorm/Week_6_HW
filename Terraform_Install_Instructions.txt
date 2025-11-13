@@ -1,0 +1,8 @@
+Terraform Set-up instructions
+Download chocolatey,then run the command
+
+choco install terraform   
+
+After installation, verify the setup by checking the Terraform version:
+
+terraform -version   
